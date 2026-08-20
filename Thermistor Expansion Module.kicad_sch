@@ -6512,7 +6512,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "TS.kicad_sch"
+		(property "Sheetfile" "schematics/TS.kicad_sch"
 			(at 217.17 81.8646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6588,7 +6588,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "LV.kicad_sch"
+		(property "Sheetfile" "schematics/LV.kicad_sch"
 			(at 92.71 81.8646 0)
 			(show_name no)
 			(do_not_autoplace no)

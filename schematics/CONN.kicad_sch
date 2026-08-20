@@ -458,7 +458,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CON6.kicad_sch"
+		(property "Sheetfile" "connectors/CON6.kicad_sch"
 			(at 74.93 76.7846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -524,7 +524,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CON7.kicad_sch"
+		(property "Sheetfile" "connectors/CON7.kicad_sch"
 			(at 74.93 97.1046 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -590,7 +590,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CON8.kicad_sch"
+		(property "Sheetfile" "connectors/CON8.kicad_sch"
 			(at 74.93 117.4246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -656,7 +656,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CON1.kicad_sch"
+		(property "Sheetfile" "connectors/CON1.kicad_sch"
 			(at 120.65 56.4646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -722,7 +722,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CON5.kicad_sch"
+		(property "Sheetfile" "connectors/CON5.kicad_sch"
 			(at 74.93 56.4646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -788,7 +788,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CON2.kicad_sch"
+		(property "Sheetfile" "connectors/CON2.kicad_sch"
 			(at 120.65 76.7846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -854,7 +854,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CON3.kicad_sch"
+		(property "Sheetfile" "connectors/CON3.kicad_sch"
 			(at 120.65 97.1046 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -920,7 +920,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CON4.kicad_sch"
+		(property "Sheetfile" "connectors/CON4.kicad_sch"
 			(at 120.65 117.4246 0)
 			(show_name no)
 			(do_not_autoplace no)
