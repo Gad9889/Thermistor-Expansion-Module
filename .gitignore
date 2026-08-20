@@ -1,0 +1,12 @@
+# KiCad editor state and generated caches
+~*.lck
+_autosave-*.kicad_sch
+*.kicad_prl
+fp-info-cache
+
+# KiCad-managed rolling backups
+Thermistor Expansion Module-backups/
+
+# Temporary import/validation output
+_component_import*/
+.library_validation_*/

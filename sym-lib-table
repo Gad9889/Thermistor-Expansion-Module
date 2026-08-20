@@ -1,0 +1,8 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "JST_PAD")(type "KiCad")(uri "${KIPRJMOD}/symbols/JST_PAD.kicad_sym")(options "")(descr "JST PAD connector symbols"))
+  (lib (name "S10B_PADSS")(type "KiCad")(uri "${KIPRJMOD}/symbols/S10B-PADSS-1_LF__SN_.kicad_sym")(options "")(descr "JST S10B-PADSS-1 (LF)(SN) symbol"))
+  (lib (name "TI_UCC12040")(type "KiCad")(uri "${KIPRJMOD}/symbols/TI_UCC12040DVER.kicad_sym")(options "")(descr "Texas Instruments UCC12040DVER symbol"))
+  (lib (name "TI_ISO1042")(type "KiCad")(uri "${KIPRJMOD}/symbols/TI_ISO1042DWR.kicad_sym")(options "")(descr "Texas Instruments ISO1042DWR symbol"))
+  (lib (name "TI_ISO1042B")(type "KiCad")(uri "${KIPRJMOD}/symbols/TI_ISO1042BDWVR.kicad_sym")(options "")(descr "Texas Instruments ISO1042BDWVR symbol"))
+)

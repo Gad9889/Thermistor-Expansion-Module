@@ -1,0 +1,803 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "13b25e86-795e-478c-b469-63e6fe581733")
+	(paper "A4")
+	(lib_symbols)
+	(bus
+		(pts
+			(xy 127 64.77) (xy 139.7 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02f60b21-4e76-401b-ac5c-7c27f1182222")
+	)
+	(bus
+		(pts
+			(xy 127 59.69) (xy 139.7 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ebded85-c0fd-4a9f-8674-ca33adc5e681")
+	)
+	(bus
+		(pts
+			(xy 127 69.85) (xy 139.7 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10db578a-d159-4803-a132-39c2fbdd3e33")
+	)
+	(wire
+		(pts
+			(xy 189.23 74.93) (xy 187.96 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c399e36-826f-4f72-b880-3da3c5ca2733")
+	)
+	(bus
+		(pts
+			(xy 127 74.93) (xy 139.7 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20e0d398-a881-4fd5-93bc-ed8cf1a141bd")
+	)
+	(wire
+		(pts
+			(xy 189.23 90.17) (xy 187.96 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "216ac2cd-6937-467f-b4fd-b37c822c5b03")
+	)
+	(bus
+		(pts
+			(xy 127 72.39) (xy 139.7 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2484848c-4c45-4844-87bc-55fbecc09176")
+	)
+	(wire
+		(pts
+			(xy 187.96 97.79) (xy 189.23 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30400eb4-6798-439f-97cc-c76b4dbdf890")
+	)
+	(wire
+		(pts
+			(xy 189.23 72.39) (xy 187.96 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46a150fc-3f77-4769-910f-8608cd7f3279")
+	)
+	(bus
+		(pts
+			(xy 127 82.55) (xy 139.7 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "508bea57-0d8f-4aca-a54a-6f6720232c0f")
+	)
+	(wire
+		(pts
+			(xy 189.23 82.55) (xy 187.96 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6af55a8a-7ea3-41d9-ab52-d8ee10c9b4ff")
+	)
+	(wire
+		(pts
+			(xy 189.23 80.01) (xy 187.96 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "735c7b15-a902-44b3-bf44-5651ff6a461e")
+	)
+	(bus
+		(pts
+			(xy 127 80.01) (xy 139.7 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8283df43-30e7-4dbb-9233-82af0371e29a")
+	)
+	(wire
+		(pts
+			(xy 187.96 100.33) (xy 189.23 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85333716-3010-4d09-99ad-45a26007ba87")
+	)
+	(wire
+		(pts
+			(xy 189.23 77.47) (xy 187.96 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87e4b22e-58f5-423e-bb3e-3c3ef27278d8")
+	)
+	(wire
+		(pts
+			(xy 187.96 69.85) (xy 189.23 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90fb1c35-5929-43aa-abe9-e05429c2f0fa")
+	)
+	(wire
+		(pts
+			(xy 187.96 102.87) (xy 189.23 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92a4348c-e8e6-4c1b-a1e5-2bd7570bda09")
+	)
+	(wire
+		(pts
+			(xy 187.96 95.25) (xy 189.23 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a30d924c-c523-409a-a02f-1658277900e2")
+	)
+	(bus
+		(pts
+			(xy 127 77.47) (xy 139.7 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a874ffe8-e09f-4c5f-9854-c660ad69737d")
+	)
+	(wire
+		(pts
+			(xy 187.96 87.63) (xy 189.23 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d733a384-850f-43d0-9f44-47e0b2504c71")
+	)
+	(wire
+		(pts
+			(xy 189.23 85.09) (xy 187.96 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df639488-8fd6-4c1a-a8ca-ede513e82303")
+	)
+	(bus
+		(pts
+			(xy 127 62.23) (xy 139.7 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1b48121-23e3-4ea4-8d0c-3ed0cc9c6387")
+	)
+	(bus
+		(pts
+			(xy 127 67.31) (xy 139.7 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecfeea3e-dcfd-420c-b48f-57192d9fca74")
+	)
+	(hierarchical_label "MUX_C1"
+		(shape input)
+		(at 189.23 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e826ebf-e44c-4fa6-9496-9bdd7cd31547")
+	)
+	(hierarchical_label "MUX_C0"
+		(shape input)
+		(at 189.23 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "30670cb3-0b0f-43a7-9c19-25a5b9d517e1")
+	)
+	(hierarchical_label "MUX_C2"
+		(shape input)
+		(at 189.23 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "490a2aad-3742-472e-a216-195d2f4f9d36")
+	)
+	(hierarchical_label "ADC1_IN12"
+		(shape output)
+		(at 189.23 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "533a45df-af50-46a6-8819-9910c1cd65b1")
+	)
+	(hierarchical_label "ADC1_IN3"
+		(shape output)
+		(at 189.23 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "570a71fb-93ba-4e4f-b839-2095f850227d")
+	)
+	(hierarchical_label "ADC1_IN2"
+		(shape output)
+		(at 189.23 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6899cda8-d56f-47e2-acab-72e88f956044")
+	)
+	(hierarchical_label "ADC1_IN5"
+		(shape output)
+		(at 189.23 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71005af4-2407-4a00-b2b2-a1aad373590d")
+	)
+	(hierarchical_label "ADC1_IN14"
+		(shape output)
+		(at 189.23 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "86354610-59aa-4a02-b8ca-02af695cfaea")
+	)
+	(hierarchical_label "MUX_C3"
+		(shape input)
+		(at 189.23 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9b2a9faf-899d-4b8b-8c0c-3d41820736ec")
+	)
+	(hierarchical_label "ADC1_IN4"
+		(shape output)
+		(at 189.23 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c118a5d8-18c0-4e7f-8d30-bffdbc4fe75e")
+	)
+	(hierarchical_label "ADC1_IN15"
+		(shape output)
+		(at 189.23 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e27fc542-c6e8-4d25-8bbc-aba0f2a9764c")
+	)
+	(hierarchical_label "ADC1_IN1"
+		(shape output)
+		(at 189.23 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f3e0c227-36c7-4fc2-9f2a-2f1222f1ddf8")
+	)
+	(hierarchical_label "ADC1_IN11"
+		(shape output)
+		(at 189.23 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9b8d576-b651-4f7f-b0cc-4478cc1cc4f6")
+	)
+	(sheet
+		(at 139.7 55.88)
+		(size 48.26 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0b095adb-374c-4bb7-9003-2267602d9fb8")
+		(property "Sheetname" "Thermistor MUXs"
+			(at 139.7 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NTC_MUX.kicad_sch"
+			(at 139.7 105.9946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADC1_IN1" output
+			(at 187.96 90.17 0)
+			(uuid "0dcf0005-8c52-4bb5-a4cb-a30fd258d5ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN2" output
+			(at 187.96 87.63 0)
+			(uuid "91e93e96-7363-41ff-8357-2860aea5bd4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN3" output
+			(at 187.96 85.09 0)
+			(uuid "08fb28d5-6eea-46a5-9c4a-f8357e56e594")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN4" output
+			(at 187.96 82.55 0)
+			(uuid "d7ab2236-c039-4442-9eae-b53aebb3c825")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN5" output
+			(at 187.96 80.01 0)
+			(uuid "f852f09d-13a9-4eea-a072-780521f757a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN11" output
+			(at 187.96 77.47 0)
+			(uuid "6ef472ab-ed3b-47c6-be78-fafa2f02a05f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN12" output
+			(at 187.96 74.93 0)
+			(uuid "8d13412b-3880-4e54-9c52-bb0f8387230c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN14" output
+			(at 187.96 72.39 0)
+			(uuid "5bffbe37-0109-42f8-abdb-a7cd724969f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN15" output
+			(at 187.96 69.85 0)
+			(uuid "c5b30bd6-254d-4050-9a87-35bfd1fb0b70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_C0" input
+			(at 187.96 102.87 0)
+			(uuid "9fc595b8-8092-4739-ad78-c60324ee81d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_C1" input
+			(at 187.96 100.33 0)
+			(uuid "d22dcd37-3bb9-4be2-bb6b-10a3876c02e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_C2" input
+			(at 187.96 97.79 0)
+			(uuid "6be63a41-c3eb-4d23-b2d6-fec61d36d6f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_C3" input
+			(at 187.96 95.25 0)
+			(uuid "2b1cbc86-9f2b-4a98-821b-11bb7cb4c561")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX1_NTC}" input
+			(at 139.7 59.69 180)
+			(uuid "c76f3ad4-5046-4ade-bb3e-b29f69eb532b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX2_NTC}" input
+			(at 139.7 62.23 180)
+			(uuid "820c24fc-7d0d-4291-bea0-7c8b685a2779")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX3_NTC}" input
+			(at 139.7 64.77 180)
+			(uuid "863e58ad-2d2d-4782-abc6-c892641f2ad1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX4_NTC}" input
+			(at 139.7 67.31 180)
+			(uuid "66caa6f5-8113-4063-abda-c05a6e6e78f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX5_NTC}" input
+			(at 139.7 69.85 180)
+			(uuid "41684af1-c2c2-4f77-a37c-22e379d1e579")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX6_NTC}" input
+			(at 139.7 72.39 180)
+			(uuid "79f5b965-fe33-445a-89de-866837a93d15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX7_NTC}" input
+			(at 139.7 74.93 180)
+			(uuid "970ba21a-465e-444d-8a98-1e28ae84ad0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX8_NTC}" input
+			(at 139.7 77.47 180)
+			(uuid "e4b330d4-6c32-45b5-b250-949daa4996e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX9_NTC}" input
+			(at 139.7 80.01 180)
+			(uuid "281cd46c-9027-4c65-95b4-87f9608e50a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX10_NTC}" input
+			(at 139.7 82.55 180)
+			(uuid "d1dc8677-d571-4413-973f-2b7ec4416d4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 55.88)
+		(size 48.26 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2fd2f7fc-a01a-4a18-99c2-8088a3987f27")
+		(property "Sheetname" "Connectors"
+			(at 78.74 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CONN.kicad_sch"
+			(at 78.74 105.9946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{MUX1_NTC}" output
+			(at 127 59.69 0)
+			(uuid "ee190b16-8d63-403b-9661-a2c2c886c9cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX2_NTC}" output
+			(at 127 62.23 0)
+			(uuid "fd1fc8ad-e007-43ae-879d-32a737c61f72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX3_NTC}" output
+			(at 127 64.77 0)
+			(uuid "2b1149b3-3b70-4840-ae51-ddc3f37c6302")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX4_NTC}" output
+			(at 127 67.31 0)
+			(uuid "bf550aa5-9b5a-47b4-9f58-561028f3d2ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX5_NTC}" output
+			(at 127 69.85 0)
+			(uuid "e9f87277-99bb-4715-920f-b6d4967d2897")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX6_NTC}" output
+			(at 127 72.39 0)
+			(uuid "741b756b-cb9a-422f-a8a4-d03c15d6d714")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX7_NTC}" output
+			(at 127 74.93 0)
+			(uuid "e9cfe258-7eff-4b12-a872-38605017eebe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX8_NTC}" output
+			(at 127 77.47 0)
+			(uuid "5ffcb17b-fbd6-4c4c-8c9b-a9d29e54259a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX9_NTC}" output
+			(at 127 80.01 0)
+			(uuid "c3c69af4-0c12-40ee-962b-f7632cadd0cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MUX10_NTC}" output
+			(at 127 82.55 0)
+			(uuid "ff6f5c0d-b203-4055-af17-b6cf5ac946ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb"
+					(page "4")
+				)
+			)
+		)
+	)
+)

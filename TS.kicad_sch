@@ -1,0 +1,781 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "34ebe5e3-3737-4787-a19e-4a0386a09318")
+	(paper "A4")
+	(lib_symbols
+		(symbol "power:+3.3V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 97.79) (xy 157.48 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f276c8-247c-470b-9af7-8c5e8bf55d74")
+	)
+	(wire
+		(pts
+			(xy 78.74 73.66) (xy 86.36 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19944ada-0777-4be7-9875-90324d4014e1")
+	)
+	(wire
+		(pts
+			(xy 134.62 68.58) (xy 157.48 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f7d919d-11c3-4eec-bca3-f9a02d4e7cc1")
+	)
+	(wire
+		(pts
+			(xy 134.62 78.74) (xy 157.48 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a0f243c-c699-4ef7-be67-4d053c54a61d")
+	)
+	(wire
+		(pts
+			(xy 134.62 100.33) (xy 157.48 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39186d13-1fd3-43c2-8b82-a2bbb86900cd")
+	)
+	(wire
+		(pts
+			(xy 134.62 88.9) (xy 157.48 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5462b189-1192-4c16-8a4f-0c187a163131")
+	)
+	(wire
+		(pts
+			(xy 134.62 81.28) (xy 157.48 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e9117aa-be2e-48b8-9cd1-e424bbe5521b")
+	)
+	(wire
+		(pts
+			(xy 134.62 76.2) (xy 157.48 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81113e0a-b831-4c8b-b6f4-4d1b956f0df7")
+	)
+	(wire
+		(pts
+			(xy 134.62 92.71) (xy 157.48 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96c36f6d-fb08-4804-919e-746775ce5b86")
+	)
+	(wire
+		(pts
+			(xy 134.62 71.12) (xy 157.48 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2d824d8-01e6-49ae-98dc-f53db17916ae")
+	)
+	(wire
+		(pts
+			(xy 78.74 71.12) (xy 86.36 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdd6b6ba-4fe5-4d52-913c-8bdfe2036500")
+	)
+	(wire
+		(pts
+			(xy 134.62 95.25) (xy 157.48 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfd4b750-4496-4607-8cec-3a68b6e70ee6")
+	)
+	(wire
+		(pts
+			(xy 134.62 83.82) (xy 157.48 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de673755-fb81-4a47-84f9-51f8ce470682")
+	)
+	(wire
+		(pts
+			(xy 134.62 73.66) (xy 157.48 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f015017f-9ef0-49c3-be4e-9b36427b7086")
+	)
+	(wire
+		(pts
+			(xy 134.62 86.36) (xy 157.48 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f967df94-ae3c-46f3-9612-267af2262b3d")
+	)
+	(hierarchical_label "CAN_RX"
+		(shape input)
+		(at 78.74 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "97671c9f-e589-4bc5-94d5-421a0c9f51f2")
+	)
+	(hierarchical_label "CAN_TX"
+		(shape output)
+		(at 78.74 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9e2b815d-bf97-4e89-afb3-5065858942c6")
+	)
+	(hierarchical_label "+3V3"
+		(shape input)
+		(at 78.74 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a54740f3-8599-41de-aef8-ff10156873b2")
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 78.74 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4215e79b-e615-4af3-bfc2-a550fb672b66")
+		(property "Reference" "#PWR069"
+			(at 78.74 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 78.74 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 78.74 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf0fb187-3a9a-42fa-bb3a-7d03e60e5b3a")
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 66.04)
+		(size 48.26 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb")
+		(property "Sheetname" "Thermistors Logic"
+			(at 157.48 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NTCs.kicad_sch"
+			(at 157.48 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADC1_IN1" output
+			(at 157.48 68.58 180)
+			(uuid "22b1dae0-6bf2-4a17-bcca-98c42ea186e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC1_IN2" output
+			(at 157.48 71.12 180)
+			(uuid "944153a6-ac9d-42d1-81cc-fc6a8137ecde")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC1_IN3" output
+			(at 157.48 73.66 180)
+			(uuid "e363f38c-2b2c-4c75-b1f8-590836a1ab57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC1_IN4" output
+			(at 157.48 76.2 180)
+			(uuid "d9820c32-bb4f-4bda-9486-a4caf3d007e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC1_IN5" output
+			(at 157.48 78.74 180)
+			(uuid "50bf3358-4017-45a2-9bb3-550c3b6abd4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC1_IN11" output
+			(at 157.48 81.28 180)
+			(uuid "fb592828-9a99-49ef-bfb1-5499029fc8b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC1_IN12" output
+			(at 157.48 83.82 180)
+			(uuid "20ba9da3-7113-457d-b3cd-d7568f03e4de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC1_IN14" output
+			(at 157.48 86.36 180)
+			(uuid "536ea773-7a2d-42c5-9094-2ea0db77c58e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC1_IN15" output
+			(at 157.48 88.9 180)
+			(uuid "b9e9de77-f1c7-4878-87c8-06d8d699c4d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MUX_C0" input
+			(at 157.48 92.71 180)
+			(uuid "91c7eaab-b822-4536-a77c-eb69cbcc1518")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MUX_C1" input
+			(at 157.48 95.25 180)
+			(uuid "6fd2668c-ecc0-475c-b6de-f1ba816b7a2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MUX_C2" input
+			(at 157.48 97.79 180)
+			(uuid "b584cc25-849b-4d94-8f99-9d96b65f3c63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MUX_C3" input
+			(at 157.48 100.33 180)
+			(uuid "c4503a52-ca29-46ca-9899-36b9a49d65d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 66.04)
+		(size 48.26 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ea1f5117-7203-46ed-9602-29ad56edc266")
+		(property "Sheetname" "STM32G431"
+			(at 86.36 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STM32G431.kicad_sch"
+			(at 86.36 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADC1_IN1" input
+			(at 134.62 68.58 0)
+			(uuid "69d45f7b-b553-4fcd-a92c-b0e1c47c9cf1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN2" input
+			(at 134.62 71.12 0)
+			(uuid "0d6c6dc2-e552-43f5-a55c-d16a4241257b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN3" input
+			(at 134.62 73.66 0)
+			(uuid "a88c6129-b8b7-4723-a18d-762056ae4ab5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN4" input
+			(at 134.62 76.2 0)
+			(uuid "ed8d6d17-4e32-4914-9725-a3267b9ad2a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN5" input
+			(at 134.62 78.74 0)
+			(uuid "1c18ebc3-db05-4fe4-91f1-7d8822a44661")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN11" input
+			(at 134.62 81.28 0)
+			(uuid "666f204e-3dc4-4836-9ba7-cbf255224b7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN12" input
+			(at 134.62 83.82 0)
+			(uuid "1e85cab3-9e34-41f8-81f2-062b91cd6a59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN14" input
+			(at 134.62 86.36 0)
+			(uuid "dd2f52bc-4c71-4e0e-a16f-1cf9fbcd804e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC1_IN15" input
+			(at 134.62 88.9 0)
+			(uuid "a4d92383-50a0-48a3-8e84-28ec88d25686")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_C0" output
+			(at 134.62 92.71 0)
+			(uuid "6706e003-c866-4091-a159-e285f5a69a4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_C1" output
+			(at 134.62 95.25 0)
+			(uuid "9cc4315c-eb79-4841-b3e1-f6033e987b82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_C2" output
+			(at 134.62 97.79 0)
+			(uuid "326ca141-e223-4f64-985e-cb43b791f95c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_C3" output
+			(at 134.62 100.33 0)
+			(uuid "68086ea8-07e5-43d8-ae32-c0e4e3fd94ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_RX" input
+			(at 86.36 71.12 180)
+			(uuid "38b28a2a-8d5e-4d33-926c-841f00f1b83e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN_TX" output
+			(at 86.36 73.66 180)
+			(uuid "f21a3523-0caf-4387-8884-1f430ee6cc9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b"
+					(page "2")
+				)
+			)
+		)
+	)
+)

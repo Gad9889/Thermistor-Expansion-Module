@@ -1,0 +1,962 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "bbcd76f0-ea6e-47f4-bd41-27e7ca870bbd")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 73.66 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e83c88f-5af4-4f0e-85a8-856fed35ecf6")
+	)
+	(junction
+		(at 119.38 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29e769e3-7953-40fc-80ff-2339c53d47fd")
+	)
+	(junction
+		(at 73.66 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f9e90c4-3f67-4ac6-80e7-347ad2459940")
+	)
+	(junction
+		(at 119.38 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "313d22e8-114a-4a3a-bf05-78f1de86d26c")
+	)
+	(junction
+		(at 73.66 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bf16185-818c-4ce3-9827-c696196899a4")
+	)
+	(junction
+		(at 119.38 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62c4d6fe-b8a4-48e6-808f-4e984d2dfee6")
+	)
+	(bus
+		(pts
+			(xy 73.66 73.66) (xy 73.66 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ceb1883-dd34-4757-88a1-591e87aca3bf")
+	)
+	(bus
+		(pts
+			(xy 120.65 63.5) (xy 119.38 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1297665d-ab41-4663-9c0e-5e1ba0146a30")
+	)
+	(bus
+		(pts
+			(xy 74.93 63.5) (xy 73.66 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "132f0e65-9740-4551-9b92-bc12bd5dddf8")
+	)
+	(bus
+		(pts
+			(xy 119.38 52.07) (xy 120.65 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "144dcc1f-ede5-423d-accb-c29af49f348d")
+	)
+	(bus
+		(pts
+			(xy 74.93 104.14) (xy 73.66 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14d9cdbd-d8b3-444b-be50-e88e334bc466")
+	)
+	(bus
+		(pts
+			(xy 66.04 93.98) (xy 73.66 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2403f62c-82d5-46c2-9e55-000a93aad63c")
+	)
+	(bus
+		(pts
+			(xy 74.93 83.82) (xy 73.66 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "250cd402-77db-4bef-86d4-fc0d48856e44")
+	)
+	(bus
+		(pts
+			(xy 119.38 72.39) (xy 120.65 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "277ce519-632e-4757-84b8-ba084c8ec1bf")
+	)
+	(bus
+		(pts
+			(xy 73.66 53.34) (xy 73.66 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e620caa-80eb-4001-b0ee-61d04942dcc5")
+	)
+	(bus
+		(pts
+			(xy 119.38 104.14) (xy 119.38 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bfeacc5-4dc3-44d6-8f7f-ca7e322497cf")
+	)
+	(bus
+		(pts
+			(xy 120.65 104.14) (xy 119.38 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40f45b1a-c29a-42aa-8980-49e9d46a8e06")
+	)
+	(bus
+		(pts
+			(xy 67.31 73.66) (xy 73.66 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44b04822-e4b1-48d8-92cc-fc625f48dfe9")
+	)
+	(bus
+		(pts
+			(xy 120.65 83.82) (xy 119.38 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b479f72-7cb8-4105-81aa-50d95596a624")
+	)
+	(bus
+		(pts
+			(xy 111.76 92.71) (xy 119.38 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fe3d96e-02a1-4182-8f64-9988f5e85eed")
+	)
+	(bus
+		(pts
+			(xy 113.03 52.07) (xy 119.38 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "618becc6-320b-487d-b507-fd6e90800f19")
+	)
+	(bus
+		(pts
+			(xy 73.66 53.34) (xy 74.93 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67e97ae7-3157-4194-a526-186b53489fc3")
+	)
+	(bus
+		(pts
+			(xy 119.38 83.82) (xy 119.38 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a5a371b-b91a-410f-a697-83c27dd8839f")
+	)
+	(bus
+		(pts
+			(xy 113.03 72.39) (xy 119.38 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f2d336f-d241-482a-8b99-875da5b9a9e3")
+	)
+	(bus
+		(pts
+			(xy 67.31 43.18) (xy 74.93 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e17110e-6673-49d2-8618-7de4f4114caa")
+	)
+	(bus
+		(pts
+			(xy 67.31 53.34) (xy 73.66 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b277899-1e3a-42cb-b2b9-e352c2419dc7")
+	)
+	(bus
+		(pts
+			(xy 119.38 63.5) (xy 119.38 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8e718f6-94ba-449e-a9ef-adc10f41dade")
+	)
+	(bus
+		(pts
+			(xy 66.04 114.3) (xy 74.93 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0313dd6-b07d-4d2b-bd93-e51742787508")
+	)
+	(bus
+		(pts
+			(xy 73.66 93.98) (xy 73.66 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d3d7ec-cd5b-44a6-a9d1-f01eddcd975d")
+	)
+	(bus
+		(pts
+			(xy 111.76 114.3) (xy 120.65 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c67c1234-e4a2-47f7-a71d-b575cbae7320")
+	)
+	(bus
+		(pts
+			(xy 113.03 43.18) (xy 120.65 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce500f33-0baa-435e-8be6-81375cf34a8e")
+	)
+	(bus
+		(pts
+			(xy 73.66 73.66) (xy 74.93 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc3fa919-94d0-44f5-be25-7f197cb0a4ad")
+	)
+	(bus
+		(pts
+			(xy 73.66 93.98) (xy 74.93 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb668f49-2402-4247-948c-90774547a616")
+	)
+	(bus
+		(pts
+			(xy 119.38 92.71) (xy 120.65 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee3d18bb-bc5a-43a8-9bf4-262c56311550")
+	)
+	(hierarchical_label "{MUX10_NTC}"
+		(shape output)
+		(at 66.04 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "040988b8-125e-4d23-9081-0673fbd836e8")
+	)
+	(hierarchical_label "{MUX3_NTC}"
+		(shape output)
+		(at 113.03 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "58d12cc0-696f-4069-91dd-b860b02637a3")
+	)
+	(hierarchical_label "{MUX9_NTC}"
+		(shape output)
+		(at 66.04 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "77cd9378-3153-46eb-93fe-4ba1406b2f56")
+	)
+	(hierarchical_label "{MUX6_NTC}"
+		(shape output)
+		(at 67.31 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8957e2d5-7f9f-452d-b72d-7d9b948b3927")
+	)
+	(hierarchical_label "{MUX4_NTC}"
+		(shape output)
+		(at 111.76 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93ee376e-ce3d-46a9-afc1-7c1e92a05215")
+	)
+	(hierarchical_label "{MUX5_NTC}"
+		(shape output)
+		(at 111.76 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9de967c4-ed00-4f86-8b06-1d775ac95ea3")
+	)
+	(hierarchical_label "{MUX7_NTC}"
+		(shape output)
+		(at 67.31 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a5a7d687-0ec3-4829-b5aa-09baaf401eab")
+	)
+	(hierarchical_label "{MUX2_NTC}"
+		(shape output)
+		(at 113.03 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ab95ef92-e3b0-4463-b6ad-fc2ce9dd1771")
+	)
+	(hierarchical_label "{MUX1_NTC}"
+		(shape output)
+		(at 113.03 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b856fe7a-ff46-41ef-a3da-1e70da5752b4")
+	)
+	(hierarchical_label "{MUX8_NTC}"
+		(shape output)
+		(at 67.31 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ceb569f4-48d9-442d-8096-a590df59d3d7")
+	)
+	(sheet
+		(at 74.93 60.96)
+		(size 15.24 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "43efe9a0-c615-402c-9cba-0203ebc3fb75")
+		(property "Sheetname" "Connector 6"
+			(at 74.93 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CON6.kicad_sch"
+			(at 74.93 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{MUX7_NTC}" output
+			(at 74.93 63.5 180)
+			(uuid "a5ca19db-5da5-41aa-9f9e-ce5eb51dcf02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX8_NTC}" output
+			(at 74.93 73.66 180)
+			(uuid "fffd92bf-c793-44ad-a1d2-dcffd726584b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/2fd2f7fc-a01a-4a18-99c2-8088a3987f27"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 74.93 81.28)
+		(size 15.24 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7b834c67-5372-4aaf-b43d-fe9751441c53")
+		(property "Sheetname" "Connector 7"
+			(at 74.93 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CON7.kicad_sch"
+			(at 74.93 97.1046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{MUX8_NTC}" output
+			(at 74.93 83.82 180)
+			(uuid "9c07fdea-143e-437d-b304-6d0df0a61090")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX9_NTC}" output
+			(at 74.93 93.98 180)
+			(uuid "5ee4f5af-acf5-4d85-a13e-76aaf4c8d80e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/2fd2f7fc-a01a-4a18-99c2-8088a3987f27"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 74.93 101.6)
+		(size 15.24 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7ccdda7c-22d9-4ba7-9e15-b328555de89e")
+		(property "Sheetname" "Connector 8"
+			(at 74.93 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CON8.kicad_sch"
+			(at 74.93 117.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{MUX9_NTC}" output
+			(at 74.93 104.14 180)
+			(uuid "07d9fef5-5371-4658-af71-85b1cb3beb7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX10_NTC}" output
+			(at 74.93 114.3 180)
+			(uuid "cdb54594-d4fc-4fe8-a574-afdff3e7878b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/2fd2f7fc-a01a-4a18-99c2-8088a3987f27"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 40.64)
+		(size 15.24 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7ce08fd7-a08c-4f9b-a487-4af2e744e42c")
+		(property "Sheetname" "Connector 1"
+			(at 120.65 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CON1.kicad_sch"
+			(at 120.65 56.4646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{MUX1_NTC}" output
+			(at 120.65 43.18 180)
+			(uuid "1e7d3bf5-39e5-4599-9325-1c43cfa8338f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX2_NTC}" output
+			(at 120.65 52.07 180)
+			(uuid "84f94058-9f95-4f28-bc97-db1480613c33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/2fd2f7fc-a01a-4a18-99c2-8088a3987f27"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 74.93 40.64)
+		(size 15.24 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "832622a1-8a05-4099-8349-780e2d0a9414")
+		(property "Sheetname" "Connector 5"
+			(at 74.93 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CON5.kicad_sch"
+			(at 74.93 56.4646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{MUX6_NTC}" output
+			(at 74.93 43.18 180)
+			(uuid "d6660725-b561-42a3-a9d6-bcc984c4a953")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX7_NTC}" output
+			(at 74.93 53.34 180)
+			(uuid "0579e0c2-7fc7-436d-8f5b-3ebd718fe129")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/2fd2f7fc-a01a-4a18-99c2-8088a3987f27"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 60.96)
+		(size 15.24 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "896069a7-76f4-4a6b-98b0-6fbe19d32df1")
+		(property "Sheetname" "Connector 2"
+			(at 120.65 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CON2.kicad_sch"
+			(at 120.65 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{MUX3_NTC}" output
+			(at 120.65 72.39 180)
+			(uuid "499e7231-7174-4040-afd4-9735da8227ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX2_NTC}" output
+			(at 120.65 63.5 180)
+			(uuid "4930cf47-9ce8-4a9f-bbf5-5776acc9f7e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/2fd2f7fc-a01a-4a18-99c2-8088a3987f27"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 81.28)
+		(size 15.24 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ea6f2194-9394-4441-8530-07451ae3211b")
+		(property "Sheetname" "Connector 3"
+			(at 120.65 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CON3.kicad_sch"
+			(at 120.65 97.1046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{MUX3_NTC}" output
+			(at 120.65 83.82 180)
+			(uuid "32a57976-c06f-4e02-aff8-4b5020c75785")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX4_NTC}" output
+			(at 120.65 92.71 180)
+			(uuid "7377d22a-aa21-4f9b-9683-4981cded5062")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/2fd2f7fc-a01a-4a18-99c2-8088a3987f27"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 101.6)
+		(size 15.24 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fcae5890-5fde-4387-84ae-756a87839ccc")
+		(property "Sheetname" "Connector 4"
+			(at 120.65 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CON4.kicad_sch"
+			(at 120.65 117.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{MUX4_NTC}" output
+			(at 120.65 104.14 180)
+			(uuid "49be8cb1-2ae0-40d4-b98e-a8bbe63e008d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{MUX5_NTC}" output
+			(at 120.65 114.3 180)
+			(uuid "6c1e9177-354b-49e7-8cfa-de2829a8622a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/2fd2f7fc-a01a-4a18-99c2-8088a3987f27"
+					(page "12")
+				)
+			)
+		)
+	)
+)
