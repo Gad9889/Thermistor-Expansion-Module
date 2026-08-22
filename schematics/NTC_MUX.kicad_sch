@@ -5,6 +5,96 @@
 	(uuid "2f7c2ce1-5879-42fc-996f-fb2ff1de2799")
 	(paper "A4")
 	(lib_symbols)
+	(text "MUX SYS"
+		(exclude_from_sim no)
+		(at 12.7 17.018 0)
+		(effects
+			(font
+				(size 5 5)
+				(thickness 0.762)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "182fc84d-18a2-457c-b233-7d1ad77b8dab")
+	)
+	(text "R(measured​)=R(NTC​)+R(ADC​)+R(wire/contact​)"
+		(exclude_from_sim no)
+		(at 15.494 120.142 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "25fdef3f-bf64-4efd-90b6-e55f1d07814d")
+	)
+	(text "10 × 16:1 muxes = 160 thermistor channels. \nAll muxes share A0–A3. \nEach mux COM connects to a separate STM32 ADC input."
+		(exclude_from_sim no)
+		(at 15.494 141.224 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3711196d-62d8-4376-9f68-652d56f77d39")
+	)
+	(text "R(ADC):\n10.0 kΩ\n±0.1%\n≤25 ppm/°C"
+		(exclude_from_sim no)
+		(at 15.494 125.984 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5605ce18-2acb-4342-ab91-04c09ce46e2a")
+	)
+	(text "25°C:\nVADC ≈ 1.25 V"
+		(exclude_from_sim no)
+		(at 15.494 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a2198f2d-2175-44dc-9464-ea200d8128b4")
+	)
+	(text "VREF = 2.5 V\nRREF = 10 kΩ\nNTC = 10 kΩ"
+		(exclude_from_sim no)
+		(at 15.24 108.204 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d8a3798d-8d33-46db-b11d-092a716e3c4c")
+	)
+	(text "MUX DISTRIBUTION: 160 thermistors are distributed across 10 × 16:1 muxes. \nConnector grouping is mechanical (20 channels/connector); mux grouping is electrical (16 channels/mux), \ntherefore mux groups cross connector boundaries."
+		(exclude_from_sim no)
+		(at 13.462 23.622 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d8ea8786-02b4-408c-ac09-e9a86fdf11ed")
+	)
+	(text "Each mux COM is pulled up to VREF_2V5 through 10k 0.1% reference resistor. \nSelected NTC forms lower leg of divider.\nADC reference and divider excitation use same VREFBUF output."
+		(exclude_from_sim no)
+		(at 15.24 134.366 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3f3f384-8886-4212-a579-f34b1adaba8f")
+	)
 	(wire
 		(pts
 			(xy 151.13 52.07) (xy 152.4 52.07)
@@ -726,7 +816,7 @@
 		)
 		(uuid "25a1420e-dadf-4405-8423-cef688e4e50f")
 	)
-	(hierarchical_label "ADC1_IN12"
+	(hierarchical_label "ADC2_IN17"
 		(shape output)
 		(at 151.13 83.82 180)
 		(effects
@@ -957,7 +1047,7 @@
 		)
 		(uuid "8e4b87bc-b150-47b1-a992-41b9f58f277a")
 	)
-	(hierarchical_label "ADC1_IN15"
+	(hierarchical_label "ADC2_IN15"
 		(shape output)
 		(at 231.14 83.82 180)
 		(effects
@@ -990,7 +1080,7 @@
 		)
 		(uuid "99084053-822b-46e6-9127-e045d4c24b0f")
 	)
-	(hierarchical_label "ADC1_IN11"
+	(hierarchical_label "ADC2_IN13"
 		(shape output)
 		(at 113.03 83.82 180)
 		(effects
@@ -1210,7 +1300,7 @@
 		)
 		(uuid "ec75a16f-a973-4e0c-9a9b-96cb6ace32c9")
 	)
-	(hierarchical_label "ADC1_IN14"
+	(hierarchical_label "ADC2_IN14"
 		(shape output)
 		(at 190.5 83.82 180)
 		(effects
@@ -1254,7 +1344,7 @@
 		)
 		(uuid "f9193da2-96db-4307-8b99-8841bbab2ed4")
 	)
-	(hierarchical_label "ADC1_IN15"
+	(hierarchical_label "ADC2_IN12"
 		(shape output)
 		(at 231.14 52.07 180)
 		(effects

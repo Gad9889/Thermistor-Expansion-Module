@@ -5,4 +5,5 @@
   (lib (name "TI_UCC12040")(type "KiCad")(uri "${KIPRJMOD}/symbols/TI_UCC12040DVER.kicad_sym")(options "")(descr "Texas Instruments UCC12040DVER symbol"))
   (lib (name "TI_ISO1042")(type "KiCad")(uri "${KIPRJMOD}/symbols/TI_ISO1042DWR.kicad_sym")(options "")(descr "Texas Instruments ISO1042DWR symbol"))
   (lib (name "TI_ISO1042B")(type "KiCad")(uri "${KIPRJMOD}/symbols/TI_ISO1042BDWVR.kicad_sym")(options "")(descr "Texas Instruments ISO1042BDWVR symbol"))
+  (lib (name "ESD2CAN24-Q1")(type "KiCad")(uri "${KIPRJMOD}/symbols/ESD2CAN24-Q1.kicad_sym")(options "")(descr "Texas Instruments ESD2CAN24-Q1 dual CAN ESD protection diode"))
 )

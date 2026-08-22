@@ -538,6 +538,285 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small_US"
 			(pin_numbers
 				(hide yes)
@@ -947,6 +1226,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 104.14 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6cb1ec28-540f-4c62-b428-d8c18828af5c")
+	)
+	(junction
+		(at 90.17 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec6666fe-7f31-4b11-853a-183706f67401")
+	)
 	(bus_entry
 		(at 129.54 82.55)
 		(size 2.54 2.54)
@@ -1123,6 +1414,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 62.23) (xy 90.17 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1251e652-7c70-4625-95c8-a4045708f4b1")
+	)
+	(wire
+		(pts
 			(xy 85.09 90.17) (xy 85.09 91.44)
 		)
 		(stroke
@@ -1140,6 +1441,16 @@
 			(type default)
 		)
 		(uuid "16b6d6a5-84fd-450b-ae89-cc4ecd3b0e11")
+	)
+	(wire
+		(pts
+			(xy 104.14 34.29) (xy 104.14 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1889e45b-bba2-447b-9f2b-6967e8d622ff")
 	)
 	(bus
 		(pts
@@ -1203,13 +1514,13 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 62.23) (xy 91.44 62.23)
+			(xy 104.14 35.56) (xy 104.14 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3d18d626-3fa5-4870-87e4-10b2c0e5236a")
+		(uuid "400f1d1a-2df3-44b3-b4aa-4fc89b17922a")
 	)
 	(wire
 		(pts
@@ -1250,6 +1561,16 @@
 			(type default)
 		)
 		(uuid "4b1477f6-6a90-4817-b65a-9a3e0e8b29a1")
+	)
+	(wire
+		(pts
+			(xy 100.33 41.91) (xy 100.33 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d0a7200-cb15-4ad0-8b54-41acd88dd041")
 	)
 	(wire
 		(pts
@@ -1320,6 +1641,26 @@
 			(type default)
 		)
 		(uuid "6edb45b1-dabc-4c41-b166-c70267389810")
+	)
+	(wire
+		(pts
+			(xy 100.33 36.83) (xy 100.33 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77f04bbd-29bf-4cea-9a34-a30e8ad5150c")
+	)
+	(wire
+		(pts
+			(xy 90.17 62.23) (xy 91.44 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78a45dcd-dc4f-4531-86ca-43029949853a")
 	)
 	(bus
 		(pts
@@ -1483,13 +1824,13 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 46.99) (xy 104.14 49.53)
+			(xy 100.33 35.56) (xy 104.14 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d8b74b8c-4509-48cc-ba8e-4724908ce35c")
+		(uuid "d3c21a27-c28a-44a3-af4b-2413426c409c")
 	)
 	(wire
 		(pts
@@ -1531,7 +1872,7 @@
 		)
 		(uuid "ec03c5e5-53d8-4bb2-a848-72cb2d104b19")
 	)
-	(label "NTC5_13"
+	(label "NTC5_12"
 		(at 129.54 90.17 180)
 		(effects
 			(font
@@ -1541,7 +1882,7 @@
 		)
 		(uuid "0a8c10e7-c6f6-418a-9059-dfd0dd01bb17")
 	)
-	(label "NTC5_5"
+	(label "NTC5_3"
 		(at 129.54 69.85 180)
 		(effects
 			(font
@@ -1551,7 +1892,7 @@
 		)
 		(uuid "0b040669-137b-434d-a705-98a0a7d46ef2")
 	)
-	(label "NTC5_8"
+	(label "NTC5_16"
 		(at 129.54 77.47 180)
 		(effects
 			(font
@@ -1561,7 +1902,7 @@
 		)
 		(uuid "116b2c0b-fd13-4abd-8c8b-e0ecd1b31f15")
 	)
-	(label "NTC5_9"
+	(label "NTC5_14"
 		(at 129.54 80.01 180)
 		(effects
 			(font
@@ -1571,7 +1912,7 @@
 		)
 		(uuid "1f661835-ccce-4c57-b10d-18fb039f10ed")
 	)
-	(label "NTC5_0"
+	(label "NTC5_7"
 		(at 129.54 57.15 180)
 		(effects
 			(font
@@ -1581,7 +1922,7 @@
 		)
 		(uuid "274d13ea-52a9-4758-988f-1c899470b62b")
 	)
-	(label "NTC5_10"
+	(label "NTC5_11"
 		(at 129.54 82.55 180)
 		(effects
 			(font
@@ -1591,7 +1932,7 @@
 		)
 		(uuid "423fa649-bfb4-4aef-a51f-21d638a494f1")
 	)
-	(label "NTC5_16"
+	(label "NTC5_8"
 		(at 129.54 95.25 180)
 		(effects
 			(font
@@ -1601,7 +1942,7 @@
 		)
 		(uuid "4b52c238-5173-47f1-a630-daa71948b680")
 	)
-	(label "NTC5_3"
+	(label "NTC5_5"
 		(at 129.54 64.77 180)
 		(effects
 			(font
@@ -1611,7 +1952,7 @@
 		)
 		(uuid "5a1676b5-88aa-446a-89bd-ba352250d7dd")
 	)
-	(label "NTC5_2"
+	(label "NTC5_4"
 		(at 129.54 62.23 180)
 		(effects
 			(font
@@ -1631,7 +1972,7 @@
 		)
 		(uuid "873c3422-8448-4ab8-a892-502201cb4cd2")
 	)
-	(label "NTC5_1"
+	(label "NTC5_6"
 		(at 129.54 59.69 180)
 		(effects
 			(font
@@ -1641,7 +1982,7 @@
 		)
 		(uuid "9715cd4d-9f74-47ea-b529-8af68354dd14")
 	)
-	(label "NTC5_12"
+	(label "NTC5_10"
 		(at 129.54 87.63 180)
 		(effects
 			(font
@@ -1651,7 +1992,7 @@
 		)
 		(uuid "9cbd268c-be71-4d41-ab14-8dd558cda52a")
 	)
-	(label "NTC5_7"
+	(label "NTC5_1"
 		(at 129.54 74.93 180)
 		(effects
 			(font
@@ -1661,7 +2002,7 @@
 		)
 		(uuid "a46ea76f-553b-42bf-a8ae-34c9bffecd69")
 	)
-	(label "NTC5_14"
+	(label "NTC5_9"
 		(at 129.54 92.71 180)
 		(effects
 			(font
@@ -1671,7 +2012,7 @@
 		)
 		(uuid "cd4ea398-58a1-4fbb-842a-b45531ba90ef")
 	)
-	(label "NTC5_4"
+	(label "NTC5_2"
 		(at 129.54 67.31 180)
 		(effects
 			(font
@@ -1681,7 +2022,7 @@
 		)
 		(uuid "ceafab0a-2c92-427a-8ba0-c6d123b2f692")
 	)
-	(label "NTC5_6"
+	(label "NTC5_0"
 		(at 129.54 72.39 180)
 		(effects
 			(font
@@ -1691,7 +2032,7 @@
 		)
 		(uuid "cfddfffd-4093-45c5-830c-5bdbec081237")
 	)
-	(label "NTC5_11"
+	(label "NTC5_13"
 		(at 129.54 85.09 180)
 		(effects
 			(font
@@ -1801,7 +2142,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_01005_0402Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 85.09 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -1834,6 +2175,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 85.09 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "700bf31e-ac82-4076-b898-fd87f5c2d6ac")
 		)
@@ -1850,20 +2202,30 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 104.14 46.99 0)
-		(mirror y)
+		(lib_id "Connector:TestPoint")
+		(at 90.17 62.23 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "80701ce3-d29d-4a51-877a-b3ceb6f56073")
-		(property "Reference" "#PWR029"
-			(at 104.14 50.8 0)
+		(uuid "2973f4a6-72c8-4095-9e6d-4541368b9e81")
+		(property "Reference" "IN5"
+			(at 92.456 67.056 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 92.71 64.2621 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1871,20 +2233,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 104.14 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 46.99 0)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 95.25 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1895,7 +2248,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 46.99 0)
+			(at 95.25 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1905,8 +2258,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 104.14 46.99 0)
+		(property "Description" ""
+			(at 90.17 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1917,12 +2270,183 @@
 			)
 		)
 		(pin "1"
-			(uuid "7f0ad141-12b8-4db0-9491-f289af8d5cb7")
+			(uuid "83bbf099-c271-42ef-85b4-0337bce42c96")
 		)
 		(instances
 			(project "Thermistor Expansion Module"
 				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/0b095adb-374c-4bb7-9003-2267602d9fb8/e07a5aaa-848b-4566-a2dd-103e2dc01119"
-					(reference "#PWR029")
+					(reference "IN5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 100.33 39.37 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4921d7e0-e667-4c9d-8114-a77e5dbe6471")
+		(property "Reference" "C24"
+			(at 97.79 38.1062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 97.79 40.6462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 100.33 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 100.33 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 100.33 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5d69cc57-f1a2-4abf-abcf-5a8449b08632")
+		)
+		(pin "1"
+			(uuid "2df24f02-2e60-4c4d-877d-1bdea8f3bdef")
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/0b095adb-374c-4bb7-9003-2267602d9fb8/e07a5aaa-848b-4566-a2dd-103e2dc01119"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 100.33 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "88cf8650-40a5-4092-926d-60f77b5166ed")
+		(property "Reference" "#PWR0101"
+			(at 100.33 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 100.33 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 100.33 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d6b29aa-ab1b-420a-8cb3-8fa304fae66b")
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/0b095adb-374c-4bb7-9003-2267602d9fb8/e07a5aaa-848b-4566-a2dd-103e2dc01119"
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -2085,6 +2609,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 104.14 34.29 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6b77b17-9067-4893-8b6e-3ddf882b774b")
+		(property "Reference" "#PWR029"
+			(at 104.14 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 104.14 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 104.14 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8d8c8bf-7fdd-4283-9188-92b8e71cef92")
+		)
+		(instances
+			(project "Thermistor Expansion Module"
+				(path "/239a371a-94b7-45c3-9fa3-2f48c733e569/aac4cda1-bd90-45e6-841a-31fd09b6db0b/4bc3806c-ce7f-4bf6-b8e9-92adf8f28afb/0b095adb-374c-4bb7-9003-2267602d9fb8/e07a5aaa-848b-4566-a2dd-103e2dc01119"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xx:CD74HC4067SM")
 		(at 104.14 74.93 0)
 		(unit 1)
@@ -2142,6 +2745,17 @@
 			)
 		)
 		(property "Description" "High-Speed CMOS Logic 16-Channel Analog Multiplexer/Demultiplexer, SSOP-24"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
 			(at 104.14 74.93 0)
 			(hide yes)
 			(show_name no)
